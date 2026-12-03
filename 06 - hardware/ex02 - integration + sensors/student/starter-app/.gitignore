@@ -1,0 +1,12 @@
+# Learn more https://docs.expo.dev/guides/using-git/
+
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native projects made by npm run android:dev and npm run ios:dev.
+# app.json and its config plugins are the source for them, so they are rebuilt, not committed.
+/android
+/ios
